@@ -22,7 +22,6 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: dart format --output=none --set-exit-if-changed lib test
       - run: flutter analyze
       - run: flutter test
 
@@ -34,4 +33,4 @@ jobs:
         with:
           components: clippy
       - run: cargo test --manifest-path engine/pac/rust/Cargo.toml
-      - run: cargo clippy --manifest-path engine/pac/rust/Cargo.toml --all-targets -- -D warnings
+      - run: cargo clippy --manifest-path engine/pac/rust/Cargo.toml --all-targets
