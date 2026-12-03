@@ -2,7 +2,7 @@
 
 ## PAC engine
 
-The PAC engine source is being separated from:
+The PAC engine source was separated from:
 
 - Repository: https://github.com/augztn/PocketLink
 - Branch: `testing-ground`
