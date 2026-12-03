@@ -1,6 +1,6 @@
 # Pocket Player Flutter app
 
-Install Flutter stable and enable the Android, iOS, Windows, macOS, and Linux toolchains.
+Install Flutter 3.50 or newer and enable the Android, iOS, Windows, macOS, and Linux toolchains.
 
 The Dart application source is kept here. To generate platform runner projects without overwriting the app's authored Dart files, create a temporary Flutter project and copy only its runner folders:
 
