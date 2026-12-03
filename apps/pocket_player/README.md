@@ -21,7 +21,7 @@ Flutter generates only runners supported by the host OS and installed toolchains
 Checks:
 
 ```sh
-dart format --output=none --set-exit-if-changed lib test
+dart format lib test
 flutter analyze
 flutter test
 ```
