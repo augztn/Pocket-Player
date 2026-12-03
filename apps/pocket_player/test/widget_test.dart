@@ -7,6 +7,6 @@ void main() {
     expect(find.text('POCKET PLAYER'), findsOneWidget);
     expect(find.text('Your library'), findsOneWidget);
     expect(find.text('Recently played'), findsOneWidget);
-    expect(find.text('Midnight City'), findsOneWidget);
+    expect(find.text('Midnight City'), findsNWidgets(2));
   });
 }
