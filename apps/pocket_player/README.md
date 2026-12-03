@@ -2,10 +2,16 @@
 
 Install Flutter stable and enable the Android, iOS, Windows, macOS, and Linux toolchains.
 
-Generate native runner folders from this directory:
+The Dart application source is kept here. To generate platform runner projects without overwriting the app's authored Dart files, create a temporary Flutter project and copy only its runner folders:
 
 ```sh
-flutter create --project-name pocket_player --org dev.augztn --platforms=android,ios,windows,macos,linux .
+tmp_dir="$(mktemp -d)"
+flutter create --project-name pocket_player --org dev.augztn --platforms=android,ios,windows,macos,linux "$tmp_dir/pocket_player"
+for platform in android ios windows macos linux; do
+  cp -R "$tmp_dir/pocket_player/$platform" .
+done
+cp "$tmp_dir/pocket_player/.metadata" .
+rm -rf "$tmp_dir"
 flutter pub get
 flutter run -d <device-id>
 ```
